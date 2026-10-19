@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "912ab9dd_b096489b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 10067
+      },
+      "writtenOn": "2026-10-19T20:05:39Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_kernel_samsung_sdm670/+/362683 proper change here.",
+      "revId": "d7677d872f5cb44fceff02d90453ffd5cb594889",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
